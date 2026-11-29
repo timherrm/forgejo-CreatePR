@@ -4,7 +4,7 @@
   "description": "A Github Action to create a pull request on your forgejo instance via API.",
   "main": "index.js",
   "dependencies": {
-    "@actions/core": "^1.11.1",
+    "@actions/core": "^3.0.0",
     "@actions/github": "^6.0.1",
     "@vercel/ncc": "^0.38.3",
     "asynckit": "^0.4.0",
